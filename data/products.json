@@ -1,0 +1,478 @@
+{
+ "shop": "https://bakesy.shop/b/the-crafty-cookie",
+ "order_request": "https://bakesy.shop/order-request/new/81d20fed-ff60-4a15-919b-476c94c9cbfc",
+ "reviews_page": "https://bakesy.shop/b/the-crafty-cookie/reviews",
+ "faqs_page": "https://bakesy.shop/b/the-crafty-cookie/faqs",
+ "categories": {
+  "cakes": {
+   "label": "Cakes",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  "cupcakes": {
+   "label": "Cupcakes",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  "cookies": {
+   "label": "Cookies",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/cookies"
+  },
+  "cake-pops": {
+   "label": "Cake Pops",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/cake-pops"
+  },
+  "party-items": {
+   "label": "Party Items",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/party-items"
+  },
+  "offerings": {
+   "label": "Offerings",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/offerings"
+  },
+  "fall-collection": {
+   "label": "Fall Collection",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/fall-collection"
+  },
+  "gluten-free": {
+   "label": "Gluten Free",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/gluten-free"
+  },
+  "holliday-rolls": {
+   "label": "Holiday Rolls",
+   "url": "https://bakesy.shop/b/the-crafty-cookie/category/holliday-rolls"
+  }
+ },
+ "products": [
+  {
+   "asset_id": "P01",
+   "name": "Wedge Cake 16 Inch Aprox. 30 Servings",
+   "price": "$75.00",
+   "category": "cakes",
+   "image_key": "elw15a3iywtb982gs7vo2x7gue92",
+   "image_url": "https://static-production.bakesy.app/elw15a3iywtb982gs7vo2x7gue92",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": "P02",
+   "name": "9x13 Single Layer Cake",
+   "price": "$70.00",
+   "category": "cakes",
+   "image_key": "faydon0nk30z9wy51avejkngsn3x",
+   "image_url": "https://static-production.bakesy.app/faydon0nk30z9wy51avejkngsn3x",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": "P05",
+   "name": "1/2 Sheet Cake Single Layer",
+   "price": "Starting at $85.00",
+   "category": "cakes",
+   "image_key": "d4cg8fhguw3ea7wjdhpii77e5qje",
+   "image_url": "https://static-production.bakesy.app/d4cg8fhguw3ea7wjdhpii77e5qje",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": "P04",
+   "name": "Full Sheet Cake (Single Layer)",
+   "price": "Starting at $115.00",
+   "category": "cakes",
+   "image_key": "z4lmr1u8692cvznm8ajdo1lv2064",
+   "image_url": "https://static-production.bakesy.app/z4lmr1u8692cvznm8ajdo1lv2064",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "6 In Barrel Cake",
+   "price": "$100.00",
+   "category": "cakes",
+   "image_key": "oh74ennn9u8kjh57hgsd8yezli7h",
+   "image_url": "https://static-production.bakesy.app/oh74ennn9u8kjh57hgsd8yezli7h",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "8 In Barrel Cake",
+   "price": "Starting at $125.00",
+   "category": "cakes",
+   "image_key": "fd6zkxoqj2f31ypaqjydx3v003ug",
+   "image_url": "https://static-production.bakesy.app/fd6zkxoqj2f31ypaqjydx3v003ug",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": "P07",
+   "name": "Two Tier Stacked Book Cake",
+   "price": "$135.00",
+   "category": "cakes",
+   "image_key": "o844onke6he5ambqqwsaz38srfwr",
+   "image_url": "https://static-production.bakesy.app/o844onke6he5ambqqwsaz38srfwr",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "10 In 3 Layer",
+   "price": "Starting at $95.00",
+   "category": "cakes",
+   "image_key": "0xelmrp4us275uqm8ittajths132",
+   "image_url": "https://static-production.bakesy.app/0xelmrp4us275uqm8ittajths132",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "First Birthday Smash Cake",
+   "price": "$35.00",
+   "category": "cakes",
+   "image_key": "azb8oyubgpitg8w7oyphusyil75l",
+   "image_url": "https://static-production.bakesy.app/azb8oyubgpitg8w7oyphusyil75l",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "6 In 3 Layers Decorated Cake",
+   "price": "$75.00",
+   "category": "cakes",
+   "image_key": "ubacxsty8f27x2j06ggcsqridsne",
+   "image_url": "https://static-production.bakesy.app/ubacxsty8f27x2j06ggcsqridsne",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": "P06",
+   "name": "Bento Boxes",
+   "price": "Starting at $55.00",
+   "category": "cakes",
+   "image_key": "kvc1gf7tgfdgm2anhxq44xe65tje",
+   "image_url": "https://static-production.bakesy.app/kvc1gf7tgfdgm2anhxq44xe65tje",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "10 In Working Fillable Barrel Cake",
+   "price": "$200.00",
+   "category": "cakes",
+   "image_key": "pgi4gbn0fvjt778d739f7x9krngc",
+   "image_url": "https://static-production.bakesy.app/pgi4gbn0fvjt778d739f7x9krngc",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "8 In 3 Layer Decorated Cake",
+   "price": "Starting at $85.00",
+   "category": "cakes",
+   "image_key": "jb6e3pwbnzki97i6rqrkpb6fmpic",
+   "image_url": "https://static-production.bakesy.app/jb6e3pwbnzki97i6rqrkpb6fmpic",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "6 In Two Layer Heart Cake",
+   "price": "$70.00",
+   "category": "cakes",
+   "image_key": "1k4ae3bp67k6hs79cslbze18zvgt",
+   "image_url": "https://static-production.bakesy.app/1k4ae3bp67k6hs79cslbze18zvgt",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": "P08",
+   "name": "6 In Vintage 3 Layer Heart Cake",
+   "price": "$80.00",
+   "category": "cakes",
+   "image_key": "rd6ekx6bc3jtc5q5xxejiurndg6j",
+   "image_url": "https://static-production.bakesy.app/rd6ekx6bc3jtc5q5xxejiurndg6j",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Number / Letter Cookie Cake",
+   "price": "Starting at $70.00",
+   "category": "cakes",
+   "image_key": "s3tqgdxfzi03xzc3yrq3u752gamy",
+   "image_url": "https://static-production.bakesy.app/s3tqgdxfzi03xzc3yrq3u752gamy",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "8 In 3 Layer Vintage Heart Cakes",
+   "price": "Starting at $95.00",
+   "category": "cakes",
+   "image_key": "ld1kcenrnsk8io81lfcu3vhs4uby",
+   "image_url": "https://static-production.bakesy.app/ld1kcenrnsk8io81lfcu3vhs4uby",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "2 Tier 6 And 8 In Cakes",
+   "price": "Starting at $140.00",
+   "category": "cakes",
+   "image_key": "if2c6rxxe9qr91opf6p2yutvi3l4",
+   "image_url": "https://static-production.bakesy.app/if2c6rxxe9qr91opf6p2yutvi3l4",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "2 Tier 8 In And 10 In  Cake",
+   "price": "Starting at $180.00",
+   "category": "cakes",
+   "image_key": "6rzi19s2xgnr82ftlcrjtoc01n6o",
+   "image_url": "https://static-production.bakesy.app/6rzi19s2xgnr82ftlcrjtoc01n6o",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "3 Tier 6 , 8 , 10 Inch",
+   "price": "Starting at $285.00",
+   "category": "cakes",
+   "image_key": "iarla2rk1odcl51lf2ki7w8gh43c",
+   "image_url": "https://static-production.bakesy.app/iarla2rk1odcl51lf2ki7w8gh43c",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Chocolate Oreo Or Candy Of Choice 6 In3 Layer Cake",
+   "price": "$75.00",
+   "category": "cakes",
+   "image_key": "n7is8ynrcpthkmewzkrt7pvq6k9b",
+   "image_url": "https://static-production.bakesy.app/n7is8ynrcpthkmewzkrt7pvq6k9b",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Choc Oreo Or Candy Bar 8 In 3 Layer Cake",
+   "price": "$85.00",
+   "category": "cakes",
+   "image_key": "773mix9o0u3cp55y69cp69pme8pb",
+   "image_url": "https://static-production.bakesy.app/773mix9o0u3cp55y69cp69pme8pb",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": null,
+   "name": "10 In Barrel Cake  (cake Only Alcohol Not Included)",
+   "price": "$140.00",
+   "category": "cakes",
+   "image_key": "ef88i125elw59d3r9dcjtwgky047",
+   "image_url": "https://static-production.bakesy.app/ef88i125elw59d3r9dcjtwgky047",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": "P03",
+   "name": "Lemon Blueberry Cake (8 In)",
+   "price": "$95.00",
+   "category": "cakes",
+   "image_key": "eiuqu0v5he4gn69i6oyxdekuc08k",
+   "image_url": "https://static-production.bakesy.app/eiuqu0v5he4gn69i6oyxdekuc08k",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cakes"
+  },
+  {
+   "asset_id": "P11",
+   "name": "Printed Announcement Cookies",
+   "price": "$50.00",
+   "category": "cookies",
+   "image_key": "8wv6gxsvwprk7sq843l9nsij8vqc",
+   "image_url": "https://static-production.bakesy.app/8wv6gxsvwprk7sq843l9nsij8vqc",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cookies"
+  },
+  {
+   "asset_id": null,
+   "name": "Made To Order Sugar Cookies (piped)",
+   "price": "$55.00",
+   "category": "cookies",
+   "image_key": "rp2jixl74uph34p8fexztmxvzemo",
+   "image_url": "https://static-production.bakesy.app/rp2jixl74uph34p8fexztmxvzemo",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cookies"
+  },
+  {
+   "asset_id": null,
+   "name": "Xl Cupcake Cake (36)",
+   "price": "$85.00",
+   "category": "cupcakes",
+   "image_key": "6p0qxj6ti2qjsnih0fqx79e4d1vd",
+   "image_url": "https://static-production.bakesy.app/6p0qxj6ti2qjsnih0fqx79e4d1vd",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": "P09",
+   "name": "Biscoff Cookie Butter Cupcakes",
+   "price": "$45.00",
+   "category": "cupcakes",
+   "image_key": "y38ehiev33tu18956yc9q2n8k1yw",
+   "image_url": "https://static-production.bakesy.app/y38ehiev33tu18956yc9q2n8k1yw",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": "P10",
+   "name": "Strawberry Shortcake Cupcakes",
+   "price": "$45.00",
+   "category": "cupcakes",
+   "image_key": "g49yunu4u9p2e33r1baa2yalhi70",
+   "image_url": "https://static-production.bakesy.app/g49yunu4u9p2e33r1baa2yalhi70",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Cookies N Cream Cupcakes",
+   "price": "$45.00",
+   "category": "cupcakes",
+   "image_key": "o91vtkgswptjvr9e01f6t0dsw3r2",
+   "image_url": "https://static-production.bakesy.app/o91vtkgswptjvr9e01f6t0dsw3r2",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Banana Pudding Cupcakes",
+   "price": "$45.00",
+   "category": "cupcakes",
+   "image_key": "abk1167y6yazc0jb1cyftqf3ero2",
+   "image_url": "https://static-production.bakesy.app/abk1167y6yazc0jb1cyftqf3ero2",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Lemon Blueberry Cupcakes",
+   "price": "$45.00",
+   "category": "cupcakes",
+   "image_key": "bxy9f3s0efp5yh6apsdfngp3q492",
+   "image_url": "https://static-production.bakesy.app/bxy9f3s0efp5yh6apsdfngp3q492",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Filled Cupcakes",
+   "price": "$45.00",
+   "category": "cupcakes",
+   "image_key": "cagueuhk7chfvaunv3jrlj3rbz27",
+   "image_url": "https://static-production.bakesy.app/cagueuhk7chfvaunv3jrlj3rbz27",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Pull Apart Cake (24 Cupcakes)",
+   "price": "$65.00",
+   "category": "cupcakes",
+   "image_key": "l7pbqatve9qblxrh0ag3oskrao9b",
+   "image_url": "https://static-production.bakesy.app/l7pbqatve9qblxrh0ag3oskrao9b",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Cupcakes Made To Order Intricate Designs",
+   "price": "$45.00",
+   "category": "cupcakes",
+   "image_key": "g0eewj5kng8bhtprcxpbhcdte7ex",
+   "image_url": "https://static-production.bakesy.app/g0eewj5kng8bhtprcxpbhcdte7ex",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": null,
+   "name": "Cupcakes",
+   "price": "$35.00",
+   "category": "cupcakes",
+   "image_key": "o9inzr6beiqqwgar3mglqn8avzr6",
+   "image_url": "https://static-production.bakesy.app/o9inzr6beiqqwgar3mglqn8avzr6",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cupcakes"
+  },
+  {
+   "asset_id": "P12",
+   "name": "Cake Pops By Dozen",
+   "price": "Starting at $38.00",
+   "category": "cake-pops",
+   "image_key": "onaxhixci4z75rvu7ze8mcedud8f",
+   "image_url": "https://static-production.bakesy.app/onaxhixci4z75rvu7ze8mcedud8f",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/cake-pops"
+  },
+  {
+   "asset_id": null,
+   "name": "Caramel / Chocolate Covered Pretzels",
+   "price": "$25.00",
+   "category": "party-items",
+   "image_key": "wu9io6wtino9sc78ylimt21t1e8u",
+   "image_url": "https://static-production.bakesy.app/wu9io6wtino9sc78ylimt21t1e8u",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/party-items"
+  },
+  {
+   "asset_id": null,
+   "name": "Chocolate Covered Pretzels",
+   "price": "$20.00",
+   "category": "party-items",
+   "image_key": "vn0wb40sxponrjyq7l6cfrzanawo",
+   "image_url": "https://static-production.bakesy.app/vn0wb40sxponrjyq7l6cfrzanawo",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/party-items"
+  },
+  {
+   "asset_id": null,
+   "name": "Printed Crackers Sold Per Box Of Approx 48",
+   "price": "$20.00",
+   "category": "party-items",
+   "image_key": "32t21bq5jk2y4ot17n7oympyx9tn",
+   "image_url": "https://static-production.bakesy.app/32t21bq5jk2y4ot17n7oympyx9tn",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/party-items"
+  },
+  {
+   "asset_id": null,
+   "name": "12 In Cookie Cakes",
+   "price": "$40.00",
+   "category": "offerings",
+   "image_key": "d4d2hog2kc9c760k28qb0p56n6kj",
+   "image_url": "https://static-production.bakesy.app/d4d2hog2kc9c760k28qb0p56n6kj",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/offerings"
+  },
+  {
+   "asset_id": null,
+   "name": "Pepperoni Rolls By The Dozen",
+   "price": "$48.00",
+   "category": "offerings",
+   "image_key": "ph3s9edq7hx708ye9br6a7ekkycg",
+   "image_url": "https://static-production.bakesy.app/ph3s9edq7hx708ye9br6a7ekkycg",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/offerings"
+  },
+  {
+   "asset_id": null,
+   "name": "Double Wedge Cake 36 In Feeds (60)",
+   "price": "$150.00",
+   "category": "offerings",
+   "image_key": "h9ocr6hh8xxm8dnuafeuzzegf2w5",
+   "image_url": "https://static-production.bakesy.app/h9ocr6hh8xxm8dnuafeuzzegf2w5",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/offerings"
+  },
+  {
+   "asset_id": null,
+   "name": "Drop Cookies",
+   "price": "$24.00",
+   "category": "fall-collection",
+   "image_key": "t86qr0dwgb7p7cosy4ofqfslvvte",
+   "image_url": "https://static-production.bakesy.app/t86qr0dwgb7p7cosy4ofqfslvvte",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/fall-collection"
+  },
+  {
+   "asset_id": null,
+   "name": "Gluten Free 6 In 3 Layer Cake",
+   "price": "$80.00",
+   "category": "gluten-free",
+   "image_key": "7bzi8nttc62ns4h2pbcmbupog7av",
+   "image_url": "https://static-production.bakesy.app/7bzi8nttc62ns4h2pbcmbupog7av",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/gluten-free"
+  },
+  {
+   "asset_id": null,
+   "name": "Gluten Free Cake 8 In 3 Layer",
+   "price": "$90.00",
+   "category": "gluten-free",
+   "image_key": "yyz0u8o2phq3942fqushp3qwevgb",
+   "image_url": "https://static-production.bakesy.app/yyz0u8o2phq3942fqushp3qwevgb",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/gluten-free"
+  },
+  {
+   "asset_id": null,
+   "name": "Gluten Free Cupcakes",
+   "price": "$45.00",
+   "category": "gluten-free",
+   "image_key": "krtukvrernio7i75bp1tvap7jzgx",
+   "image_url": "https://static-production.bakesy.app/krtukvrernio7i75bp1tvap7jzgx",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/gluten-free"
+  },
+  {
+   "asset_id": null,
+   "name": "Cinnamon Rolls By Dozen",
+   "price": "$40.00",
+   "category": "holliday-rolls",
+   "image_key": "g83njx5abrjg356yuz1uik4rntbb",
+   "image_url": "https://static-production.bakesy.app/g83njx5abrjg356yuz1uik4rntbb",
+   "page": "https://bakesy.shop/b/the-crafty-cookie/category/holliday-rolls"
+  }
+ ]
+}

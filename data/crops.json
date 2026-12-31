@@ -1,0 +1,55 @@
+{
+ "note": "Detail crops for the Mount Nebo photo index. Box = relative [x, y, w, h] in the original photo (0..1). Defaults are center crops; refine after viewing the originals.",
+ "crops": [
+  {
+   "id": "C01",
+   "asset_id": "P01",
+   "box": [
+    0.25,
+    0.25,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "C02",
+   "asset_id": "P02",
+   "box": [
+    0.25,
+    0.25,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "C03",
+   "asset_id": "P04",
+   "box": [
+    0.25,
+    0.25,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "C04",
+   "asset_id": "P06",
+   "box": [
+    0.25,
+    0.25,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "C05",
+   "asset_id": "P03",
+   "box": [
+    0.25,
+    0.25,
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}
